@@ -1,81 +1,97 @@
-# Pátio SP06
+# 🚌 Pátio SP06: Controle de Ônibus Fretados
 
-App Flutter para o líder de pátio do Fretadão no SP06 (Mercado Livre · Araçariguama).
-Registra chegada e saída das linhas, mostra o pátio ao vivo e gera o
-relatório de final de turno pronto para o WhatsApp.
+App mobile em **Flutter** que digitaliza a rotina do líder de pátio de ônibus fretados: registra chegadas e saídas das linhas, mostra o pátio ao vivo e gera o relatório de final de turno pronto para enviar no WhatsApp.
 
-Funciona **offline**, em um celular só: tudo fica salvo no aparelho e é
-apagado ao encerrar a jornada.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B4AB?style=flat)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=flat)
 
-## Rodar no celular
+## 💡 Como surgiu a ideia
 
-Pré-requisito no Windows: ativar o **Modo de desenvolvedor**
-(`start ms-settings:developers`).
+A ideia nasceu de um trabalho freelancer que fiz numa empresa que cuida da operação de ônibus fretados. No pátio, todo o controle era feito **manualmente**: anotávamos no papel o horário de chegada de cada linha, os atrasos e as ocorrências. O guia de bolso só trazia os horários de saída, e no fim de cada turno era preciso montar o relatório à mão para enviar no WhatsApp.
 
-**Com cabo USB** (depuração USB ligada no celular):
+Vivendo esse problema no dia a dia, pensei: *e se tudo isso estivesse num app?* Foi assim que comecei este projeto, para digitalizar a rotina do pátio, diminuir erros e poupar tempo de quem está na operação.
+
+## ✅ A solução
+
+Um app pensado para ser usado **em pé, andando pelo pátio**, com o mínimo de digitação:
+
+- 🕐 **Escolha do turno** (T1 a T5) e da janela de chegada ou saída
+- 🚏 **Registro de chegadas**: todas as linhas contam como no horário; o líder só marca a que **atrasou** ou **não veio**, com o motivo
+- 🅿️ **Pátio ao vivo**: em qual vaga cada linha parou
+- 🚦 **Conferência da saída**: quais linhas previstas já estão no pátio e o aviso das que ainda faltam
+- ⚠️ **Ocorrências** do turno
+- 📲 **Relatório automático** em texto, pronto para colar no WhatsApp
+- 📴 **Funciona offline**: os dados ficam salvos no aparelho durante a jornada
+
+## 🛠️ Tecnologias
+
+| Tecnologia | Uso no projeto |
+|---|---|
+| Flutter / Dart | Interface multiplataforma |
+| Riverpod | Gerenciamento de estado |
+| go_router | Navegação entre telas |
+| shared_preferences | Persistência local (offline) |
+| intl | Datas e horários em pt-BR |
+| url_launcher | Envio do relatório para o WhatsApp |
+| flutter_test | Testes das regras de negócio |
+
+## 🏗️ Arquitetura
+
+O projeto é organizado **por funcionalidade (feature-first)**, separando regras de negócio da interface:
+
+```
+lib/
+├── app/          # tema (cores e fontes) e rotas
+├── core/         # regras de horário, jornada e turno (funções puras e testadas)
+├── data/         # leitura do guia do pátio (JSON)
+├── features/
+│   ├── jornada/      # entrada do líder
+│   ├── inicio/       # menu principal
+│   ├── turno/        # escolha do turno
+│   ├── chegada/      # chegadas e motivo do atraso
+│   ├── saida/        # conferência da saída
+│   ├── patio/        # vagas e pátio ao vivo
+│   ├── disposicao/   # quem vai para onde
+│   ├── ocorrencias/  # ocorrências do turno
+│   ├── contatos/     # contatos úteis
+│   └── relatorio/    # relatório para o WhatsApp
+└── widgets/      # componentes reutilizáveis
+```
+
+Os horários, linhas e vagas ficam em um arquivo JSON (`assets/data/`), então a escala pode ser atualizada **sem mexer no código**.
+
+## ▶️ Como executar
+
+Pré-requisitos: [Flutter SDK](https://docs.flutter.dev/get-started/install) instalado. No Windows, ative o **Modo de desenvolvedor**.
 
 ```bash
-flutter devices
+git clone https://github.com/Damazio-Silva/app-patio-fretados.git
+cd app-patio-fretados
+flutter pub get
 flutter run
 ```
 
-**Gerando o APK** para instalar sem cabo:
+Para gerar o APK e instalar sem cabo:
 
 ```bash
 flutter build apk --release --split-per-abi
 ```
 
-Para a maioria dos celulares atuais (ex.: moto e22) use
-`build/app/outputs/flutter-apk/app-arm64-v8a-release.apk` (~19 MB).
-Celulares bem antigos usam o `app-armeabi-v7a-release.apk`.
+O arquivo fica em `build/app/outputs/flutter-apk/`. Para a maioria dos celulares atuais, use o `app-arm64-v8a-release.apk`.
 
-## Testes
+## 🧪 Testes
 
 ```bash
 flutter analyze
 flutter test
 ```
 
-## Atualizar a escala (linhas, vagas, horários)
+Os testes conferem as regras de turno e jornada e a consistência do guia (vagas em sequência, sem linhas repetidas).
 
-Tudo que vem do guia do pátio está em
-[`assets/data/guia_sp06.json`](assets/data/guia_sp06.json):
+## 👤 Autor
 
-- `turnos`: horário de chegada → saída de T1 a T5 (tela "Qual turno?").
-- `janelas`: cada janela de pátio aberto, com
-  - `chegada.limite`: depois desse horário a chegada conta como **atraso**;
-  - `saidas`: turnos que saem e horário das portas;
-  - `vagas`: linha por vaga, na ordem do guia (`aprendiz: true` para Gatti aprendiz).
-- `transportadoras`: nome e cor da bolinha.
-
-Depois de editar, rode `flutter test`: os testes conferem se as vagas
-continuam 1, 2, 3… sem buracos e sem linha repetida.
-
-Regras de atraso e o modelo do relatório: [`docs/modelo_relatorio.md`](docs/modelo_relatorio.md).
-
-## Estrutura
-
-```
-lib/
-  app/        tema (cores/fontes) e rotas
-  core/       horários e regras de jornada/turno (funções puras, testadas)
-  data/       leitura do guia (JSON)
-  features/
-    jornada/     01 entrada do líder
-    inicio/      02 menu
-    turno/       03–04 qual turno / chegada ou saída
-    chegada/     05–08 chegadas e motivo do atraso
-    saida/       09 conferência da saída
-    patio/       10–13 vagas, pátio ao vivo, aviso, finalizar
-    disposicao/  14 quem para onde
-    ocorrencias/ 15 ocorrências
-    relatorio/   16 relatório do WhatsApp
-  widgets/    componentes reutilizados
-```
-
-## Pendências conhecidas
-
-- O guia não lista as linhas que chegam com o **T4 às 08:20**; essa chegada
-  ainda não pode ser registrada.
-- As fontes (Space Grotesk, Work Sans, IBM Plex Mono) são baixadas na primeira
-  vez que o app abre com internet e ficam guardadas no celular.
+**Damazio da Silva Maia**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damazio-da-silva-maia) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Damazio-Silva)
