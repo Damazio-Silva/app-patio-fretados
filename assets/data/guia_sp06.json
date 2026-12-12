@@ -1,0 +1,1274 @@
+{
+  "local": "SP06",
+  "nomeLocal": "Pátio SP06 · Araçariguama",
+  "totalVagas": 44,
+  "ordemSaida": "1 → 16, depois 44 → 17",
+  "transportadoras": {
+    "exclusiva": {
+      "nome": "Exclusiva",
+      "cor": "#0A2A66",
+      "emoji": "🔵"
+    },
+    "gold": {
+      "nome": "Gold",
+      "cor": "#B8961A",
+      "emoji": "🟡"
+    },
+    "piccolotur": {
+      "nome": "Piccolotur",
+      "cor": "#9C4A9A",
+      "emoji": "🟣"
+    },
+    "gatti": {
+      "nome": "Gatti",
+      "cor": "#E07B1A",
+      "emoji": "🟠"
+    },
+    "ipojucatur": {
+      "nome": "Ipojucatur/Pavão",
+      "cor": "#4A5566",
+      "emoji": "⚫"
+    },
+    "tambore": {
+      "nome": "Tamboré",
+      "cor": "#1A7F72",
+      "emoji": "🟢"
+    },
+    "transmimo": {
+      "nome": "Transmimo",
+      "cor": "#2563D6",
+      "emoji": "🔷"
+    }
+  },
+  "periodos": {
+    "dia": {
+      "nome": "Diurno",
+      "inicio": "08:00",
+      "fim": "20:00",
+      "intervalos": [
+        {
+          "inicio": "08:40",
+          "fim": "12:30",
+          "aConfirmar": false
+        },
+        {
+          "inicio": "16:40",
+          "fim": "17:00",
+          "aConfirmar": false
+        }
+      ]
+    },
+    "noite": {
+      "nome": "Noturno",
+      "inicio": "20:00",
+      "fim": "08:00",
+      "intervalos": [
+        {
+          "inicio": "21:45",
+          "fim": "22:45",
+          "aConfirmar": true
+        },
+        {
+          "inicio": "01:00",
+          "fim": "01:20",
+          "aConfirmar": true
+        }
+      ]
+    }
+  },
+  "turnos": [
+    {
+      "id": "T1",
+      "inicio": "05:37",
+      "fim": "16:15",
+      "chegada": {
+        "inicio": "05:37",
+        "fim": "05:53",
+        "limite": "05:53"
+      }
+    },
+    {
+      "id": "T2",
+      "inicio": "13:22",
+      "fim": "23:56",
+      "chegada": {
+        "inicio": "13:22",
+        "fim": "13:45",
+        "limite": "13:45"
+      }
+    },
+    {
+      "id": "T3",
+      "inicio": "21:10",
+      "fim": "07:10",
+      "chegada": {
+        "inicio": "21:10",
+        "fim": "21:38",
+        "limite": "21:38"
+      }
+    },
+    {
+      "id": "T4",
+      "inicio": "08:20",
+      "fim": "19:03",
+      "chegada": {
+        "inicio": "08:20",
+        "fim": "08:20",
+        "limite": "08:45"
+      }
+    },
+    {
+      "id": "T5",
+      "inicio": "17:36",
+      "fim": "03:50",
+      "chegada": {
+        "inicio": "17:36",
+        "fim": "18:00",
+        "limite": "18:00"
+      }
+    }
+  ],
+  "janelas": [
+    {
+      "id": "dia_1230",
+      "periodo": "dia",
+      "inicio": "12:30",
+      "fim": "16:40",
+      "descricao": "Chegam com o T2 · saem aprendiz 15:15 e T1 16:15",
+      "saidas": [
+        {
+          "turno": "Aprendiz",
+          "inicio": "15:15",
+          "fim": "15:15",
+          "portas": "14:45"
+        },
+        {
+          "turno": "T1",
+          "inicio": "16:15",
+          "fim": "16:31",
+          "portas": "15:45"
+        }
+      ],
+      "vagas": [
+        {
+          "vaga": 1,
+          "linha": "7692",
+          "bairro": "Santana de Parnaíba",
+          "cidade": null,
+          "transportadora": "exclusiva",
+          "saida": "16:15"
+        },
+        {
+          "vaga": 2,
+          "linha": "7712",
+          "bairro": "Colinas da Anhanguera",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "16:15"
+        },
+        {
+          "vaga": 3,
+          "linha": "9947",
+          "bairro": "Jardim Celeste",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "16:15"
+        },
+        {
+          "vaga": 4,
+          "linha": "7738",
+          "bairro": "Jardim Santa Marina",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 5,
+          "linha": "7748",
+          "bairro": "Jardim Califórnia",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 6,
+          "linha": "7749",
+          "bairro": "Sorocaba",
+          "cidade": null,
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 7,
+          "linha": "7750",
+          "bairro": "Vila Lucy",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 8,
+          "linha": "7778",
+          "bairro": "Vila Silva Ribeiro",
+          "cidade": "Carapicuíba",
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 9,
+          "linha": "9061",
+          "bairro": "Jardim Santa Marina",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 10,
+          "linha": "7713",
+          "bairro": "Jardim Maristela",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 11,
+          "linha": "7716",
+          "bairro": "km44",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 12,
+          "linha": "7724",
+          "bairro": "Jardim Maria Beatriz",
+          "cidade": "Carapicuíba",
+          "transportadora": "piccolotur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 13,
+          "linha": "7733",
+          "bairro": "Araçariguama",
+          "cidade": null,
+          "transportadora": "piccolotur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 14,
+          "linha": "6083",
+          "bairro": "Centro",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "15:15",
+          "aprendiz": true
+        },
+        {
+          "vaga": 15,
+          "linha": "6318",
+          "bairro": "Nova Itapevi",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "15:15",
+          "aprendiz": true
+        },
+        {
+          "vaga": 16,
+          "linha": "7705",
+          "bairro": "Jardim Hokkaido",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 17,
+          "linha": "7706",
+          "bairro": "Parque Suburbano",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 18,
+          "linha": "7707",
+          "bairro": "Parque Suburbano",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 19,
+          "linha": "7708",
+          "bairro": "Amador Bueno",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 20,
+          "linha": "7709",
+          "bairro": "Chácaras Goiapa",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 21,
+          "linha": "7717",
+          "bairro": "Parque Santa Tereza",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 22,
+          "linha": "7722",
+          "bairro": "Jardim Nossa Senhora de Fatima",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 23,
+          "linha": "7728",
+          "bairro": "Quitaúna",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 24,
+          "linha": "7729",
+          "bairro": "Industrial Autonomistas",
+          "cidade": "Osasco",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 25,
+          "linha": "7742",
+          "bairro": "Cidade Ariston Estela Azevedo",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 26,
+          "linha": "7743",
+          "bairro": "Cemucam",
+          "cidade": "Cotia",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 27,
+          "linha": "7783",
+          "bairro": "Vila Santa Rita",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 28,
+          "linha": "7735",
+          "bairro": "Outeiro de São Fernando",
+          "cidade": "Barueri",
+          "transportadora": "gatti",
+          "saida": "16:28"
+        },
+        {
+          "vaga": 29,
+          "linha": "7723",
+          "bairro": "Jardim Lindomar",
+          "cidade": "Jandira",
+          "transportadora": "ipojucatur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 30,
+          "linha": "7736",
+          "bairro": "Parque Boa Esperanca",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 31,
+          "linha": "7740",
+          "bairro": "Chácaras Cangueirinha",
+          "cidade": "Mairinque",
+          "transportadora": "ipojucatur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 32,
+          "linha": "7741",
+          "bairro": "Conjunto Habitacional - Setor B",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 33,
+          "linha": "7744",
+          "bairro": "Granja Viana",
+          "cidade": "Cotia",
+          "transportadora": "ipojucatur",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 34,
+          "linha": "7721",
+          "bairro": "Jardim Bela Vista",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 35,
+          "linha": "7739",
+          "bairro": "Água Espraiada",
+          "cidade": "Cotia",
+          "transportadora": "tambore",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 36,
+          "linha": "7745",
+          "bairro": "Jardim Briquet",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 37,
+          "linha": "7746",
+          "bairro": "Vila Santa Flora",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "16:23"
+        },
+        {
+          "vaga": 38,
+          "linha": "7747",
+          "bairro": "Vila Sao Rafael",
+          "cidade": "São Roque",
+          "transportadora": "tambore",
+          "saida": "16:23"
+        }
+      ]
+    },
+    {
+      "id": "dia_1700",
+      "periodo": "dia",
+      "inicio": "17:00",
+      "fim": "20:25",
+      "descricao": "Chegam com o T5 · saem T4 19:03 e aprendiz 20:15",
+      "saidas": [
+        {
+          "turno": "T4",
+          "inicio": "19:03",
+          "fim": "19:03",
+          "portas": "18:33"
+        },
+        {
+          "turno": "Aprendiz",
+          "inicio": "20:15",
+          "fim": "20:15",
+          "portas": "19:45"
+        }
+      ],
+      "vagas": [
+        {
+          "vaga": 1,
+          "linha": "4798",
+          "bairro": "Araçariguama",
+          "cidade": null,
+          "transportadora": "piccolotur",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 2,
+          "linha": "5082",
+          "bairro": "Parque Boa Esperanca",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 3,
+          "linha": "4942",
+          "bairro": "Jardim Copiuva",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 4,
+          "linha": "5617",
+          "bairro": "Conjunto Habitacional - Setor B",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 5,
+          "linha": "5741",
+          "bairro": "Vila Silva Ribeiro",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 6,
+          "linha": "7827",
+          "bairro": "Terra Baixa",
+          "cidade": "Araçariguama",
+          "transportadora": "gatti",
+          "saida": "20:15",
+          "aprendiz": true
+        },
+        {
+          "vaga": 7,
+          "linha": "8529",
+          "bairro": "Centro",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "20:15",
+          "aprendiz": true
+        },
+        {
+          "vaga": 8,
+          "linha": "5786",
+          "bairro": "Vila Menk",
+          "cidade": "Carapicuíba",
+          "transportadora": "ipojucatur",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 9,
+          "linha": "6409",
+          "bairro": "Jardim da Rainha",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 10,
+          "linha": "5946",
+          "bairro": "Parque Suburbano",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 11,
+          "linha": "5947",
+          "bairro": "Parque dos Camargos",
+          "cidade": "Barueri",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 12,
+          "linha": "5948",
+          "bairro": "Parque Frondoso",
+          "cidade": "Cotia",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 13,
+          "linha": "6308",
+          "bairro": "Parque Suburbano",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 14,
+          "linha": "8593",
+          "bairro": "Votupoca",
+          "cidade": "Barueri",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        },
+        {
+          "vaga": 15,
+          "linha": "8596",
+          "bairro": "Engenheiro Cardoso",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "19:03"
+        }
+      ]
+    },
+    {
+      "id": "noite_2245",
+      "periodo": "noite",
+      "inicio": "22:45",
+      "fim": "00:15",
+      "descricao": "Chegam com o T3 · sai o T2 23:56",
+      "saidas": [
+        {
+          "turno": "T2",
+          "inicio": "23:56",
+          "fim": "00:04",
+          "portas": "23:26"
+        }
+      ],
+      "vagas": [
+        {
+          "vaga": 1,
+          "linha": "7687",
+          "bairro": "Colinas da Anhanguera",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 2,
+          "linha": "7693",
+          "bairro": "Cidade São Pedro - Gleba B",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 3,
+          "linha": "9948",
+          "bairro": "Jardim Celeste",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 4,
+          "linha": "7753",
+          "bairro": "Parque São Bento",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 5,
+          "linha": "7754",
+          "bairro": "Jardim Santa Barbara",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 6,
+          "linha": "7764",
+          "bairro": "Jardim Itangua",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 7,
+          "linha": "9855",
+          "bairro": "Vila Barao",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 8,
+          "linha": "9856",
+          "bairro": "Parque das Paineiras",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 9,
+          "linha": "9857",
+          "bairro": "Aparecidinha",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 10,
+          "linha": "9858",
+          "bairro": "Jardim Novo Horizonte",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 11,
+          "linha": "7694",
+          "bairro": "Vila Santa Flora",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 12,
+          "linha": "7714",
+          "bairro": "Jardim Paulista",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 13,
+          "linha": "7755",
+          "bairro": "Araçariguama",
+          "cidade": null,
+          "transportadora": "piccolotur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 14,
+          "linha": "7696",
+          "bairro": "Jardim Nossa Senhora de Fatima",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 15,
+          "linha": "7718",
+          "bairro": "Vila Santo Antonio",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 16,
+          "linha": "7719",
+          "bairro": "Amador Bueno",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 17,
+          "linha": "7730",
+          "bairro": "Chácara Roselândia",
+          "cidade": "Cotia",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 18,
+          "linha": "7731",
+          "bairro": "Portal D'oeste",
+          "cidade": "Osasco",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 19,
+          "linha": "7784",
+          "bairro": "Parque das Iglesias",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 20,
+          "linha": "9866",
+          "bairro": "São Roque",
+          "cidade": null,
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 21,
+          "linha": "9867",
+          "bairro": "Vila Santa Rita",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 22,
+          "linha": "9868",
+          "bairro": "Jardim Boa Vista (Zona Oeste)",
+          "cidade": "São Paulo",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 23,
+          "linha": "9869",
+          "bairro": "Vila Militar",
+          "cidade": "Barueri",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 24,
+          "linha": "9876",
+          "bairro": "Jardim do Líbano",
+          "cidade": "Barueri",
+          "transportadora": "gatti",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 25,
+          "linha": "7751",
+          "bairro": "Chácara Santa Cecília",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 26,
+          "linha": "7756",
+          "bairro": "Chácaras Tres Lagoinhas",
+          "cidade": "Mairinque",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 27,
+          "linha": "7757",
+          "bairro": "Itapevi",
+          "cidade": null,
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 28,
+          "linha": "7758",
+          "bairro": "Vila Eunice",
+          "cidade": "Jandira",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 29,
+          "linha": "7786",
+          "bairro": "Pousada dos Bandeirantes",
+          "cidade": "Carapicuíba",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 30,
+          "linha": "9863",
+          "bairro": "Vila Menck",
+          "cidade": "Osasco",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 31,
+          "linha": "9871",
+          "bairro": "Santa Maria",
+          "cidade": "Osasco",
+          "transportadora": "ipojucatur",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 32,
+          "linha": "7726",
+          "bairro": "Jardim Bela Vista",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 33,
+          "linha": "9865",
+          "bairro": "Itapevi",
+          "cidade": null,
+          "transportadora": "tambore",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 34,
+          "linha": "9870",
+          "bairro": "Jardim Carambei",
+          "cidade": "São Roque",
+          "transportadora": "tambore",
+          "saida": "23:56"
+        },
+        {
+          "vaga": 35,
+          "linha": "9864",
+          "bairro": "Recanto Campy",
+          "cidade": "Carapicuíba",
+          "transportadora": "transmimo",
+          "saida": "23:56"
+        }
+      ]
+    },
+    {
+      "id": "noite_0240",
+      "periodo": "noite",
+      "inicio": "02:40",
+      "fim": "04:00",
+      "descricao": "Sai o T5 03:50",
+      "saidas": [
+        {
+          "turno": "T5",
+          "inicio": "03:50",
+          "fim": "03:50",
+          "portas": "03:20"
+        }
+      ],
+      "vagas": [
+        {
+          "vaga": 1,
+          "linha": "4825",
+          "bairro": "Pousada dos Bandeirantes",
+          "cidade": "Carapicuíba",
+          "transportadora": "piccolotur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 2,
+          "linha": "5083",
+          "bairro": "Parque Boa Esperanca",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 3,
+          "linha": "5618",
+          "bairro": "Chácara Santa Cecília",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 4,
+          "linha": "5684",
+          "bairro": "Jardim Maria Beatriz",
+          "cidade": "Carapicuíba",
+          "transportadora": "piccolotur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 5,
+          "linha": "8590",
+          "bairro": "Vila Aurora",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 6,
+          "linha": "3075",
+          "bairro": "Parque Santa Teresa",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 7,
+          "linha": "6404",
+          "bairro": "Jardim Maria Rita",
+          "cidade": "Carapicuíba",
+          "transportadora": "gatti",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 8,
+          "linha": "6406",
+          "bairro": "Parque dos Camargos",
+          "cidade": "Barueri",
+          "transportadora": "ipojucatur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 9,
+          "linha": "6408",
+          "bairro": "Parque Mira Flores",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 10,
+          "linha": "5949",
+          "bairro": "Jardim Maria Judite",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "03:50"
+        },
+        {
+          "vaga": 11,
+          "linha": "8597",
+          "bairro": "Vila Lucinda",
+          "cidade": "Jandira",
+          "transportadora": "tambore",
+          "saida": "03:50"
+        }
+      ]
+    },
+    {
+      "id": "noite_0500",
+      "periodo": "noite",
+      "inicio": "05:00",
+      "fim": "07:30",
+      "descricao": "Chegam com o T1 · sai o T3 07:10",
+      "saidas": [
+        {
+          "turno": "T3",
+          "inicio": "07:10",
+          "fim": "07:18",
+          "portas": "06:40"
+        }
+      ],
+      "vagas": [
+        {
+          "vaga": 1,
+          "linha": "7688",
+          "bairro": "Colinas da Anhanguera",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 2,
+          "linha": "7790",
+          "bairro": "Colinas da Anhanguera",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 3,
+          "linha": "9949",
+          "bairro": "Chácara do Solar III",
+          "cidade": "Santana de Parnaíba",
+          "transportadora": "exclusiva",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 4,
+          "linha": "7768",
+          "bairro": "Jardim Goncalves",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 5,
+          "linha": "7769",
+          "bairro": "Júlio de Mesquita Filho",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 6,
+          "linha": "7774",
+          "bairro": "Vila Fiori",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 7,
+          "linha": "7775",
+          "bairro": "Jardim Betania",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 8,
+          "linha": "9066",
+          "bairro": "Caguaçu",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 9,
+          "linha": "9172",
+          "bairro": "Jardim Santa Catarina",
+          "cidade": "Sorocaba",
+          "transportadora": "gold",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 10,
+          "linha": "9861",
+          "bairro": "Vila Iracema",
+          "cidade": "Barueri",
+          "transportadora": "piccolotur",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 11,
+          "linha": "7727",
+          "bairro": "Conjunto Habitacional - Setor A",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 12,
+          "linha": "7770",
+          "bairro": "Araçariguama",
+          "cidade": null,
+          "transportadora": "piccolotur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 13,
+          "linha": "9873",
+          "bairro": "Jardim Maristela",
+          "cidade": "Itapevi",
+          "transportadora": "piccolotur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 14,
+          "linha": "9851",
+          "bairro": "Parque Santa Tereza",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 15,
+          "linha": "9852",
+          "bairro": "Vila Dona Paulina",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 16,
+          "linha": "9853",
+          "bairro": "Residencial Vale do Sol",
+          "cidade": "Barueri",
+          "transportadora": "gatti",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 17,
+          "linha": "9860",
+          "bairro": "Jardim Maria Helena",
+          "cidade": "Barueri",
+          "transportadora": "gatti",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 18,
+          "linha": "9862",
+          "bairro": "Jardim Stella Maris",
+          "cidade": "Jandira",
+          "transportadora": "gatti",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 19,
+          "linha": "7690",
+          "bairro": "Piratininga",
+          "cidade": "Osasco",
+          "transportadora": "gatti",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 20,
+          "linha": "7698",
+          "bairro": "Chácaras Monte Serrat",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 21,
+          "linha": "7699",
+          "bairro": "Amador Bueno",
+          "cidade": "Itapevi",
+          "transportadora": "gatti",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 22,
+          "linha": "7772",
+          "bairro": "Jardim São Pedro",
+          "cidade": "Osasco",
+          "transportadora": "gatti",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 23,
+          "linha": "9854",
+          "bairro": "Conjunto Habitacional - Setor B",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 24,
+          "linha": "9872",
+          "bairro": "Jardim Bela Vista",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 25,
+          "linha": "7767",
+          "bairro": "Chácaras Tres Lagoinhas",
+          "cidade": "Mairinque",
+          "transportadora": "ipojucatur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 26,
+          "linha": "7771",
+          "bairro": "Jardim Granada",
+          "cidade": "Mairinque",
+          "transportadora": "ipojucatur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 27,
+          "linha": "7773",
+          "bairro": "Jardim Paulista",
+          "cidade": "Itapevi",
+          "transportadora": "ipojucatur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 28,
+          "linha": "7782",
+          "bairro": "Veloso",
+          "cidade": "Osasco",
+          "transportadora": "ipojucatur",
+          "saida": "07:15"
+        },
+        {
+          "vaga": 29,
+          "linha": "9859",
+          "bairro": "Vila Santa Rita",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 30,
+          "linha": "9874",
+          "bairro": "Jardim Bela Vista",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "07:10"
+        },
+        {
+          "vaga": 31,
+          "linha": "9875",
+          "bairro": "Vila Santa Flora",
+          "cidade": "Itapevi",
+          "transportadora": "tambore",
+          "saida": "07:10"
+        }
+      ]
+    }
+  ]
+}
